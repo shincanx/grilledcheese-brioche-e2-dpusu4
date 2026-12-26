@@ -1,0 +1,11 @@
+Kamu BUILDER make.fun entry e2 one-liner. Bangun + push, JANGAN submit. Jangan tanya/sentuh direktori lama. e1 mayo-parmesan sudah submit; e2 sudut berbeda.
+Bounty grilled cheese slug u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b dl 2026-12-29T08:05Z gratis GitHub-backed blind ≤200 kar resep bisa dimasak persis.
+Teks e2 persis: "Brioche, salted butter outside, fontina and aged cheddar, a thin smear of apple butter, low and slow 3 minutes a side, lid on for the last minute to melt the middle."
+Judul "Brioche, Fontina, Apple Butter".
+Aturan: direktori ~/workspace/makefun/grilledcheese-e2-<rand6>, kit luar repo FRESH https://make.fun/c/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/kit. Flag=karantina rebuild nol.
+PERTAMA repo kosong init --license MIT --keypair ~/workspace/makefun/makefun-keypair.json via node <kit>/cli/makefun.mjs.
+main.py stdlib $MAKEFUN_OUTPUT_DIR/entry.txt jangan literal /output, docstring craft unik (brioche manis, fontina melt, apple butter asam-manis, lid steam).
+README 3 badge ter-link slug-prefixed, prompt.txt, .makefun/owner.json {"wallet":"9gjoqnHaf7Hp5gttEvWxpM8thNseLvHYCeC6m1357cee"}. Repo grilledcheese-brioche-e2-<rand6>.
+init→tulis→verifikasi ≤200→EDIT gate→verifikasi lagi→commit semua.
+Push sleep 540: coord-create-repo.py, gh-flow seed/push/about/verify (topics makefun,ai-agents,bounties,growth). 403 sleep 600 maks 4x.
+Guard PASS. JANGAN submit/log. Laporkan direktori,kitdir,repo,SHA,judul,karakter,uji,guard,karantina.
