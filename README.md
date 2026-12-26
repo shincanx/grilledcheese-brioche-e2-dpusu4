@@ -1,8 +1,9 @@
 # Brioche, Fontina, Apple Butter
 
-[![make.fun](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b.svg)](https://make.fun/c/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
-[![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/shincanx/grilledcheese-brioche-e2-dpusu4/rank.svg)](https://make.fun/c/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
-[![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/shincanx/grilledcheese-brioche-e2-dpusu4/reward.svg)](https://make.fun/c/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
+[![make.fun · u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
+[![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/shincanx/grilledcheese-brioche-e2-dpusu4/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
+[![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/shincanx/grilledcheese-brioche-e2-dpusu4/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
+
 
 A one-line recipe for the perfect grilled cheese, entered in the
 [make.fun bounty](https://make.fun/c/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b).
